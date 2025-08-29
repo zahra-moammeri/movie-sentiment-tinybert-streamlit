@@ -17,4 +17,4 @@ predict = st.button("predict")
 if predict:
     with st.spinner("Predicting..."):
         output = classifier(text)
-        st.write(output[0].get("label"))
+        st.write(output)
